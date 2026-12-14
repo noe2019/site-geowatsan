@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"GEO-WATSAN SARL","slogan":"Bâtissons l'avenir, bâtissons le monde de vos rêves","description":"Forages, puits aménagés, pompes, adduction et traitement de l'eau, études géophysiques et géotechniques, plans, maisons clés en main et suivi de travaux.","telephone":["+237670504333","+237658838407","+237620573064"],"email":"gs.watsat.ingeneer@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Immeuble WAFO Pierre, porte 102","addressLocality":"Bafoussam","addressRegion":"Ouest","addressCountry":"CM"},"areaServed":"Cameroun","sameAs":["https://www.facebook.com/profile.php?id=100094113715155"]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"GEO-WATSAN SARL","slogan":"Bâtissons l'avenir, bâtissons le monde de vos rêves","description":"Forages, puits aménagés, pompes, adduction et traitement de l'eau, études géophysiques et géotechniques, plans, maisons clés en main et suivi de travaux.","telephone":["+237670504333","+237658838407","+237620573064"],"email":"gs.watsat.ingeneer@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Immeuble WAFO Pierre, porte 102","addressLocality":"Bafoussam","addressRegion":"Ouest","addressCountry":"CM"},"areaServed":"Cameroun","paymentAccepted":"Orange Money, MTN Mobile Money, virement bancaire, espèces","currenciesAccepted":"XAF","sameAs":["https://www.facebook.com/profile.php?id=100094113715155"]}
 </script>
 <style>
 /* VOICE  : chantier sérieux, ingénieur de terrain — direct, rassurant, sans jargon inutile.
@@ -169,6 +169,16 @@ input,select,textarea{font:inherit;font-size:16px;padding:11px 12px;border:1px s
 .creds svg{width:22px;height:22px;color:var(--blue);margin-top:2px}
 @media(max-width:820px){.about{grid-template-columns:1fr}.about img{max-width:360px}}
 
+/* références */
+.sub{font-size:22px;margin:0 0 14px}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px;margin-bottom:40px}
+.ref{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:8px;padding:16px;background:#fff}
+.ref:nth-child(n+6){border-top-color:var(--lat)}.ref:nth-child(n+8){border-top-color:var(--yel)}
+.rk{font-size:13px;font-weight:700;color:var(--mut)}
+.ref h3{font-size:18px;margin:4px 0 10px}
+.ref dl{margin:0;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:600px){.refs{grid-template-columns:1fr 1fr;gap:10px}.ref{padding:12px}.ref h3{font-size:16px}.ref dl{gap:4px 14px}.ref dd{font-size:17px}}.ref dt{font-size:12.5px;color:var(--mut)}.ref dd{margin:0;font-weight:800;font-size:20px;font-stretch:80%;white-space:nowrap}
+
 /* avis */
 .revs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:28px}
 .rev{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;display:grid;gap:8px;align-content:start}
@@ -236,7 +246,7 @@ footer a{color:#fff}
   </div>
   <div class="facts">
    <div><b>5 ans</b><span>d'expérience terrain</span></div>
-   <div><b>20 prestations</b><span>eau, études, BTP, finitions</span></div>
+   <div><b>22 prestations</b><span>eau, études, BTP, formations</span></div>
    <div><b>National</b><span>tout le territoire camerounais</span></div>
    <div><b>RCCM 2023</b><span>société enregistrée</span></div>
   </div>
@@ -247,7 +257,7 @@ footer a{color:#fff}
  <div class="head"><h2>Catalogue et prix</h2><p class="lead">Choisissez une ou plusieurs prestations, ajoutez-les à votre demande, puis envoyez-la en quelques étapes. Tous les prix sont en francs CFA.</p></div>
  <div class="chips" role="group" aria-label="Filtrer le catalogue" id="chips"></div>
  <div class="cat" id="cat"></div>
- <p class="box" style="margin-top:22px"><strong>Ouverture de dossier : 20 000 à 50 000 FCFA.</strong> Toute prestation « sur devis » qui nécessite une descente sur le terrain avant l'élaboration du devis exige une ouverture de dossier. Ces frais couvrent la descente sur le terrain, la collecte et le traitement des données.</p>
+ <p class="box" style="margin-top:22px"><strong>Ouverture de dossier : 20 000 FCFA pour un puits aménagé, 50 000 FCFA pour les autres prestations.</strong> Toute prestation « sur devis » qui nécessite une descente sur le terrain avant l'élaboration du devis exige une ouverture de dossier. Ces frais couvrent la descente sur le terrain, la collecte et le traitement des données.</p>
 </div></section>
 
 <section class="band alt" id="methode"><div class="wrap">
@@ -311,7 +321,10 @@ footer a{color:#fff}
 </div></section>
 
 <section class="band" id="realisations"><div class="wrap">
- <div class="head"><h2>Nos chantiers</h2><p class="lead">Études, forages, châteaux d'eau et bâtiments : nos équipes sur le terrain.</p></div>
+ <div class="head"><h2>Nos réalisations</h2><p class="lead">Des forages de 75 à 102 m de profondeur, des puits aménagés et des bâtiments, dans l'Ouest et le Centre du Cameroun.</p></div>
+ <h3 class="sub">Quelques références</h3>
+ <div class="refs"><article class="ref"><span class="rk">Forage · 2022</span><h3>Awaïe Escalier</h3><dl><div><dt>Profondeur</dt><dd>82 m</dd></div><div><dt>Débit</dt><dd>3 m³/h</dd></div></dl></article><article class="ref"><span class="rk">Forage · 2025</span><h3>Batcham</h3><dl><div><dt>Profondeur</dt><dd>80 m</dd></div><div><dt>Débit</dt><dd>1,5 m³/h</dd></div></dl></article><article class="ref"><span class="rk">Forage · 2025</span><h3>Eyan</h3><dl><div><dt>Profondeur</dt><dd>102 m</dd></div><div><dt>Débit</dt><dd>2 m³/h</dd></div></dl></article><article class="ref"><span class="rk">Forage · 2026</span><h3>Nkolbisson</h3><dl><div><dt>Profondeur</dt><dd>100 m</dd></div><div><dt>Débit</dt><dd>10 m³/h</dd></div></dl></article><article class="ref"><span class="rk">Forage</span><h3>École du Centre, Dschang</h3><dl><div><dt>Profondeur</dt><dd>75 m</dd></div><div><dt>Débit</dt><dd>5 m³/h</dd></div></dl></article><article class="ref"><span class="rk">Puits aménagé · 2024</span><h3>Ganka, Baleng</h3><dl><div><dt>Profondeur</dt><dd>13 m</dd></div><div><dt>Débit</dt><dd>10 m³/jour</dd></div></dl></article><article class="ref"><span class="rk">Puits aménagé · 2023</span><h3>Baleveng</h3><dl><div><dt>Profondeur</dt><dd>34 m</dd></div><div><dt>Débit</dt><dd>2 m³/jour</dd></div></dl></article><article class="ref"><span class="rk">Bâtiment · 2023</span><h3>Construction d'un R+1, Bafoussam</h3><dl><div><dt>Délai d'exécution</dt><dd>5 mois</dd></div></dl></article><article class="ref"><span class="rk">Bâtiment · 2025</span><h3>Réhabilitation d'une maison, Bafoussam</h3><dl><div><dt>Délai d'exécution</dt><dd>60 jours</dd></div></dl></article></div>
+ <h3 class="sub">En images</h3>
  <div class="chips" role="group" aria-label="Filtrer les réalisations" id="gchips"></div>
  <div class="gal" id="gal"></div>
  <div class="vids">
@@ -342,8 +355,8 @@ footer a{color:#fff}
    <h3>Zone, rapports et paiement</h3>
    <ul>
     <li>Point de référence : porte 102, immeuble WAFO Pierre, Bafoussam. Nous intervenons dans tout le pays.</li>
-    <li>Rapports d'études : retrait au bureau ou envoi à votre adresse. Les frais d'envoi dépendent de la ville et sont confirmés dans le récapitulatif.</li>
-    <li>Les modes de paiement acceptés vous sont indiqués avec le récapitulatif.</li>
+    <li>Rapports d'études : retrait gratuit au bureau, ou envoi à votre adresse — forfait de 5 000 FCFA hors de Bafoussam.</li>
+    <li>Paiement accepté par Orange Money, MTN Mobile Money, virement bancaire ou en espèces.</li>
    </ul>
   </div>
  </div>
@@ -361,7 +374,7 @@ footer a{color:#fff}
   </div>
   <label>Date et heure souhaitées<input id="date" type="datetime-local"></label>
   <div class="lbl">Remise du rapport (études)
-   <div class="radio"><label><input type="radio" name="liv" value="Retrait au bureau (Bafoussam)" checked>Retrait au bureau</label><label><input type="radio" name="liv" value="Envoi à mon adresse">Envoi à mon adresse</label></div>
+   <div class="radio"><label><input type="radio" name="liv" value="Retrait au bureau (Bafoussam)" checked>Retrait au bureau</label><label><input type="radio" name="liv" value="Envoi à mon adresse (forfait 5 000 FCFA hors Bafoussam)">Envoi à mon adresse (5 000 FCFA hors Bafoussam)</label></div>
   </div>
   <label id="adrw" hidden>Adresse d'expédition du rapport<input id="adr" placeholder="Ville, quartier, repère"></label>
   <label>Options et précisions<textarea id="msg" rows="3" placeholder="Usage de l'eau, surface du terrain, étude simple ou expertise, délais…"></textarea></label>
@@ -386,7 +399,7 @@ footer a{color:#fff}
    <li><svg><use href="#i-ok"/></svg><span>RCCM : RC/BFM/2023/B/145 — NIU : M032218060414C</span></li>
    <li><svg><use href="#i-ok"/></svg><span>Attestation de conformité fiscale</span></li>
    <li><svg><use href="#i-ok"/></svg><span>Équipement de prospection géophysique en propre</span></li>
-   <li><svg><use href="#i-ok"/></svg><span>Formations proposées aux techniciens et aux particuliers</span></li>
+   <li><svg><use href="#i-ok"/></svg><span>Formations en études géophysiques et géotechniques</span></li>
   </ul>
  </div>
 </div></section>
@@ -422,10 +435,10 @@ footer a{color:#fff}
 <section class="band" id="faq"><div class="wrap faq">
  <div class="head"><h2>Questions fréquentes</h2></div>
  <details><summary>Combien coûte un forage ?</summary><p>Le prix d'un forage ou d'un puits aménagé est fixé sur devis, après l'étude géophysique et hydrogéologique de votre terrain (150 000 FCFA). Cette étude détermine l'emplacement et la profondeur, donc le coût réel.</p></details>
- <details><summary>Pourquoi payer une ouverture de dossier ?</summary><p>Pour les prestations qui exigent une descente sur le terrain avant le devis, les frais d'ouverture de dossier (20 000 à 50 000 FCFA) couvrent le déplacement, la collecte et le traitement des données.</p></details>
+ <details><summary>Pourquoi payer une ouverture de dossier ?</summary><p>Pour les prestations qui exigent une descente sur le terrain avant le devis, les frais d'ouverture de dossier couvrent le déplacement, la collecte et le traitement des données : 20 000 FCFA pour un puits aménagé, 50 000 FCFA pour les autres prestations.</p></details>
  <details><summary>Quels sont les délais ? Et pour une demande urgente ?</summary><p>Indiquez la date souhaitée dans le formulaire. Votre demande ne vaut pas confirmation automatique : nous vérifions notre disponibilité et vous communiquons les délais réels avant toute commande.</p></details>
- <details><summary>Comment se passent le paiement, l'acompte et l'annulation ?</summary><p>Les modes de paiement, l'acompte éventuel et les conditions d'annulation ou de modification figurent dans le récapitulatif que nous vous envoyons. Rien n'est payé avant votre accord.</p></details>
- <details><summary>Comment recevoir mon rapport d'étude ?</summary><p>Vous pouvez le retirer à notre bureau de Bafoussam ou le recevoir à votre adresse ; les frais d'envoi dépendent de la ville et sont confirmés à l'avance.</p></details>
+ <details><summary>Comment payer ? Et pour l'acompte ou l'annulation ?</summary><p>Nous acceptons Orange Money, MTN Mobile Money, le virement bancaire et les espèces. L'acompte éventuel et les conditions d'annulation ou de modification figurent dans le récapitulatif que nous vous envoyons : rien n'est payé avant votre accord.</p></details>
+ <details><summary>Comment recevoir mon rapport d'étude ?</summary><p>Vous pouvez le retirer gratuitement à notre bureau de Bafoussam, ou le recevoir à votre adresse : l'envoi hors de Bafoussam est facturé au forfait de 5 000 FCFA.</p></details>
  <details><summary>Je vis à l'étranger : puis-je suivre mon projet ?</summary><p>Oui. Toute la commande se fait à distance, et nous vous tenons informé de l'avancement sur WhatsApp, sans que vous ayez besoin d'être sur place.</p></details>
  <details><summary>Où intervenez-vous ?</summary><p>Notre bureau est à Bafoussam, mais nous intervenons sur tout le territoire camerounais.</p></details>
 </div></section>
@@ -484,7 +497,8 @@ const CAT=[
  ['fin','Carrelage',DEVIS,'Pose de carrelage intérieur et extérieur.',''],
  ['fin','Peinture',DEVIS,'Peinture intérieure et extérieure.',''],
  ['fin','Design d\'intérieur',DEVIS,'Aménagement et décoration de vos espaces.',''],
- ['for','Formations','Selon la formation','Formations pratiques dans nos domaines d\'expertise.','geo7']
+ ['for','Formation en études géophysiques',DEVIS,'Prospection électrique, acquisition et interprétation des données de terrain.','geo7'],
+ ['for','Formation en études géotechniques',DEVIS,'Essais de sol, interprétation des résultats et rapport géotechnique.','gt1']
 ];
 const GAL=[
  ['fo','fo2','Foration avec l\'équipe GEO-WATSAN','w t'],['et','geo1','Prospection géophysique','w'],['ce','ce2','Château d\'eau réalisé','t'],
